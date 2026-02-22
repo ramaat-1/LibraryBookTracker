@@ -1,0 +1,1 @@
+[2026-02-22T16:15:29] INVALID LINE: "Bad Book::123:0" - MalformedBookEntryException: Title or author is empty

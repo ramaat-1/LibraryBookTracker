@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "LibraryBookTracker",
+      "request": "launch",
+      "mainClass": "LibraryBookTracker",
+"args": ["books.txt", "Rama Book:Test Author:1234567890123:5"]}
+  ]
+}
