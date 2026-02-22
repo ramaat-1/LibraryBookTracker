@@ -42,7 +42,6 @@ public class LibraryBookTracker {
             int errorCount = 0;
             int validCount = 0;
 
-            // قراءة الملف
             try (BufferedReader reader = new BufferedReader(new FileReader(catalogFile))) {
                 String line;
 
@@ -94,7 +93,6 @@ public class LibraryBookTracker {
             System.out.println("Valid records: " + validCount);
             System.out.println("Errors encountered: " + errorCount);
 
-            // تحديد نوع العملية
             boolean isIsbnSearch = operationArg.matches("\\d{13}");
             boolean isAddOperation = operationArg.chars().filter(ch -> ch == ':').count() == 3;
 
@@ -121,7 +119,6 @@ public class LibraryBookTracker {
         System.out.println("Thank you for using the Library Book Tracker.");
     }
 
-    // ================== خارج main ==================
 
     private static void printHeader() {
         System.out.printf("%-30s %-20s %-15s %5s%n",
